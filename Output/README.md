@@ -1,2 +1,2 @@
 # Output Analisis
-Folder hasil pengolahan, analisis, dan visualisasi data reksa dana Indonesia
+Berisi seluruh hasil pengolahan, analisis, validasi, dan visualisasi data industri reksa dana menggunakan SQL, Python, Tableau, dan Power BI
