@@ -1,2 +1,2 @@
 # Output Analisis
-Folder ini berisi hasil pengolahan, analisis, dan visualisasi data reksa dana Indonesia.
+Folder hasil pengolahan, analisis, dan visualisasi data reksa dana Indonesia
